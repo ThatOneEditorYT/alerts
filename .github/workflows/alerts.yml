@@ -17,7 +17,7 @@ jobs:
           path: seen.json
           key: seen-${{ github.run_id }}
           restore-keys: seen-
-      - run: python3 alerts.py
+      - run: python3 alerts.py --test
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           HOME_LATLON: ${{ secrets.HOME_LATLON }}
